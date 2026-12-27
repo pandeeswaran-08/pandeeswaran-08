@@ -38,29 +38,29 @@
 
   <!-- Stack Bar (Combined) -->
   <g transform="translate(25, 55)">
-    <rect x="0" y="0" width="180" height="8" rx="4" fill="#3572A5"/>
-    <rect x="184" y="0" width="130" height="8" rx="4" fill="#3178C6"/>
-    <rect x="318" y="0" width="80" height="8" rx="4" fill="#f1e05a"/>
-    <rect x="402" y="0" width="43" height="8" rx="4" fill="#38ef7d"/>
+    <rect x="0" y="0" width="208" height="8" rx="4" fill="#3572A5"/>
+    <rect x="212" y="0" width="181" height="8" rx="4" fill="#3178C6"/>
+    <rect x="397" y="0" width="24" height="8" rx="4" fill="#A97BFF"/>
+    <rect x="425" y="0" width="20" height="8" rx="4" fill="#f1e05a"/>
   </g>
 
   <!-- Legend 1: Python -->
   <circle cx="34" cy="90" r="5" fill="#3572A5"/>
-  <text x="48" y="94" class="lang-name">Python (AI / ML / FastAPI)</text>
-  <text x="470" y="94" class="lang-pct" text-anchor="end">41%</text>
+  <text x="48" y="94" class="lang-name">Python (NLP / RAG / FastAPI / ML)</text>
+  <text x="470" y="94" class="lang-pct" text-anchor="end">47%</text>
 
   <!-- Legend 2: TypeScript -->
   <circle cx="34" cy="115" r="5" fill="#3178C6"/>
-  <text x="48" y="119" class="lang-name">TypeScript (Next.js / NestJS)</text>
-  <text x="470" y="119" class="lang-pct" text-anchor="end">30%</text>
+  <text x="48" y="119" class="lang-name">TypeScript (React / Next.js / Full-Stack)</text>
+  <text x="470" y="119" class="lang-pct" text-anchor="end">41%</text>
 
-  <!-- Legend 3: JavaScript -->
-  <circle cx="34" cy="140" r="5" fill="#f1e05a"/>
-  <text x="48" y="144" class="lang-name">JavaScript (Node / React)</text>
-  <text x="470" y="144" class="lang-pct" text-anchor="end">18%</text>
+  <!-- Legend 3: Kotlin -->
+  <circle cx="34" cy="140" r="5" fill="#A97BFF"/>
+  <text x="48" y="144" class="lang-name">Kotlin (Android AI Apps)</text>
+  <text x="470" y="144" class="lang-pct" text-anchor="end">6%</text>
 
-  <!-- Legend 4: SQL and Geodata -->
-  <circle cx="34" cy="165" r="5" fill="#38ef7d"/>
-  <text x="48" y="169" class="lang-name">SQL, PostGIS &amp; Others</text>
-  <text x="470" y="169" class="lang-pct" text-anchor="end">11%</text>
+  <!-- Legend 4: JavaScript -->
+  <circle cx="34" cy="165" r="5" fill="#f1e05a"/>
+  <text x="48" y="169" class="lang-name">JavaScript (Web &amp; Tooling)</text>
+  <text x="470" y="169" class="lang-pct" text-anchor="end">6%</text>
 </svg>

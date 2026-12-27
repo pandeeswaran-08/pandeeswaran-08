@@ -1,12 +1,12 @@
 <!-- Hero Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=160&section=header&text=Pandeeswaran%20P&fontSize=44&fontColor=ffb347&animation=fadeIn&fontAlignY=38&desc=AI%20%26amp%3B%20Data%20Science%20%7C%20Full-Stack%20%26amp%3B%20ML%20Engineer&descAlignY=60&descSize=17&descColor=36bcf7" alt="Pandeeswaran P" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=160&section=header&text=Pandeeswaran%20P&fontSize=44&fontColor=ffb347&animation=fadeIn&fontAlignY=38&desc=AI%20%26amp%3B%20Data%20Science%20%7C%20LLM%2FRAG%20%26amp%3B%20Full-Stack%20Developer&descAlignY=60&descSize=16&descColor=36bcf7" alt="Pandeeswaran P" width="100%" />
 </div>
 
 <!-- Typing Subheader -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=FFB347&center=true&vCenter=true&width=580&lines=Building+AI+Systems%2C+GNNs+%26+LLM+Pipelines;B.Tech+AI+%26+Data+Science+%40+NSCET;Full-Stack+Engineering+%7C+FastAPI+%7C+Next.js" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=FFB347&center=true&vCenter=true&width=600&lines=Building+LLM%2FRAG+%26+Multi-Agent+AI+Systems;B.Tech+AI+%26+Data+Science+%40+NSCET+(3rd+Year);Python+%7C+FastAPI+%7C+LangChain+%7C+MERN+%7C+Kotlin" alt="Typing animation" />
   </a>
 </div>
 
@@ -29,52 +29,54 @@
 
 ### 👨‍💻 About
 
-B.Tech **AI & Data Science** student at **NSCET, Theni** (Anna University) focused on turning research ideas into production software — spanning **Graph Neural Networks, LLM/RAG agents, Geospatial AI, and Full-Stack systems**.
+3rd Year **B.Tech AI & Data Science** student at **NSCET, Theni** (Anna University) building **LLM/RAG applications, multi-agent systems, NLP pipelines, and full-stack web & Android apps**.
 
-`Focus:` Deep Learning & Autonomous Agents · `Open To:` AI/ML Internships & Freelance · `Stack:` Python, PyTorch, FastAPI, TypeScript, Next.js
+`Stack:` Python · FastAPI · LangChain · LangGraph · TypeScript · MERN · Kotlin · `Open To:` AI/ML Internships &amp; Collaborations
 
 ---
 
-### 🔭 Featured Projects
+### 🔭 Featured Repositories
 
 <table>
   <tr>
     <td width="50%">
-      <b>🛰️ <a href="https://github.com/pandeeswaran-08/GeoSentinel">GeoSentinel</a></b><br/>
-      On-prem AI satellite intelligence for semantic retrieval &amp; change detection.<br/>
-      <sub><code>FastAPI</code> · <code>PyTorch</code> · <code>PostGIS</code> · <code>FAISS</code></sub>
+      <b>🧬 <a href="https://github.com/pandeeswaran-08/RS-AI">RS-AI (SpatialBioAI)</a></b> ⭐<br/>
+      Spatial transcriptomics workspace with multi-agent RAG backend.<br/>
+      <sub><code>React</code> · <code>TypeScript</code> · <code>Plotly</code> · <code>FastAPI</code> · <code>LangGraph</code> · <code>SQLite FTS5</code></sub>
     </td>
     <td width="50%">
-      <b>🏔️ <a href="https://github.com/pandeeswaran-08/LEWAS">LEWAS</a></b><br/>
-      Multi-agent landslide early warning system using Sentinel-1/2 &amp; IoT telemetry.<br/>
-      <sub><code>Multi-Agent</code> · <code>TypeScript</code> · <code>Geospatial</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <b>🕸️ Financial Fraud Graph Engine</b><br/>
-      Real-time transaction anomaly detection using GraphSAGE neural networks.<br/>
-      <sub><code>GraphSAGE</code> · <code>FastAPI</code> · <code>React</code></sub>
-    </td>
-    <td width="50%">
-      <b>🎓 <a href="https://github.com/pandeeswaran-08/SIH-">SIH Enrolment Platform</a></b><br/>
-      Evidence-linked AICTE + APAAR verification with OCR &amp; anomaly checks.<br/>
-      <sub><code>Next.js</code> · <code>NestJS</code> · <code>OCR</code></sub>
+      <b>🎗️ <a href="https://github.com/pandeeswaran-08/Novartis-Breast-Cancer-Progression-Prediction">Breast Cancer Progression AI</a></b> ⭐<br/>
+      ML-powered breast cancer progression prediction &amp; Android app.<br/>
+      <sub><code>Kotlin</code> · <code>Android</code> · <code>Machine Learning</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <b>📡 WiFi Presence Detection</b><br/>
-      Device-free human presence &amp; motion tracking via WiFi CSI signals.<br/>
-      <sub><code>Signal Processing</code> · <code>ML</code> · <code>Final Year Project</code></sub>
+      <b>🤖 <a href="https://github.com/pandeeswaran-08/ziv-bot">ziv-bot</a></b> ⭐<br/>
+      Personal assistant for Android &amp; Web with voice, chat, routines, expenses &amp; music.<br/>
+      <sub><code>TypeScript</code> · <code>Android &amp; Web</code> · <code>Voice AI</code></sub>
     </td>
     <td width="50%">
-      <b>💳 NSCET Fee Collection System</b><br/>
-      Departmental full-stack fee management &amp; automated receipt tracking.<br/>
-      <sub><code>Full-Stack</code> · <code>Web App</code></sub>
+      <b>🎓 <a href="https://github.com/pandeeswaran-08/NSCET-">NSCET Attendance Intelligence</a></b><br/>
+      AI-powered smart institutional attendance tracking platform for NSCET.<br/>
+      <sub><code>TypeScript</code> · <code>AI Analytics</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <b>🏗️ <a href="https://github.com/pandeeswaran-08/tib-rcc-design-checking">tib-rcc-design-checking</a></b><br/>
+      AI-assisted RCC structural design, automated CAD, BOQ &amp; cost analysis.<br/>
+      <sub><code>TypeScript</code> · <code>CAD Automation</code> · <code>AI</code></sub>
+    </td>
+    <td width="50%">
+      <b>🛡️ <a href="https://github.com/pandeeswaran-08/SIH-">SIH- Verification Pipeline</a></b><br/>
+      Evidence-linked AICTE + APAAR verification with OCR &amp; anomaly detection.<br/>
+      <sub><code>TypeScript</code> · <code>OCR</code> · <code>Explainable AI</code></sub>
     </td>
   </tr>
 </table>
+
+> **🧪 AI, NLP &amp; ML Lab:** <a href="https://github.com/pandeeswaran-08/RAG-pipe-line-">Local RAG Pipeline</a> · <a href="https://github.com/pandeeswaran-08/MLP">MLP from Scratch (NumPy)</a> ⭐ · <a href="https://github.com/pandeeswaran-08/NLP-pipe-line-">NLP Pipeline</a> ⭐ · <a href="https://github.com/pandeeswaran-08/NLP-Tokenization-Project">Tokenization</a> · <a href="https://github.com/pandeeswaran-08/word2vec-tech">Word2Vec</a> · <a href="https://github.com/pandeeswaran-08/GLoVe-demo-">GloVe</a> · <a href="https://github.com/pandeeswaran-08/fast-text-">FastText</a> · <a href="https://github.com/pandeeswaran-08/LEWAS_NER">LEWAS_NER</a>
 
 ---
 

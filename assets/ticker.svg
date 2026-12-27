@@ -53,58 +53,58 @@
       <!-- Item sequence (duplicated for infinite loop) -->
       <g>
         <text y="29" class="tech-pill">
-          <tspan x="20" class="cyan-text">⚡ AI &amp; LLMs</tspan>
+          <tspan x="20" class="cyan-text">⚡ LLMs &amp; RAG</tspan>
           <tspan dx="16" class="dot">◆</tspan>
           <tspan dx="16" class="green-text">Python</tspan>
           <tspan dx="16" class="dot">◆</tspan>
           <tspan dx="16" class="gold-text">FastAPI</tspan>
           <tspan dx="16" class="dot">◆</tspan>
-          <tspan dx="16" class="cyan-text">PyTorch</tspan>
+          <tspan dx="16" class="cyan-text">LangGraph</tspan>
           <tspan dx="16" class="dot">◆</tspan>
-          <tspan dx="16" class="green-text">GraphSAGE</tspan>
+          <tspan dx="16" class="green-text">TypeScript</tspan>
           <tspan dx="16" class="dot">◆</tspan>
           <tspan dx="16" class="gold-text">React</tspan>
           <tspan dx="16" class="dot">◆</tspan>
-          <tspan dx="16" class="cyan-text">Next.js</tspan>
+          <tspan dx="16" class="cyan-text">Kotlin</tspan>
           <tspan dx="16" class="dot">◆</tspan>
-          <tspan dx="16" class="green-text">NestJS</tspan>
+          <tspan dx="16" class="green-text">NLP &amp; Embeddings</tspan>
           <tspan dx="16" class="dot">◆</tspan>
           <tspan dx="16" class="gold-text">LangChain</tspan>
           <tspan dx="16" class="dot">◆</tspan>
-          <tspan dx="16" class="cyan-text">PostGIS</tspan>
+          <tspan dx="16" class="cyan-text">SQLite FTS5</tspan>
           <tspan dx="16" class="dot">◆</tspan>
-          <tspan dx="16" class="green-text">GeoSentinel</tspan>
+          <tspan dx="16" class="green-text">MERN Stack</tspan>
           <tspan dx="16" class="dot">◆</tspan>
-          <tspan dx="16" class="gold-text">Docker</tspan>
+          <tspan dx="16" class="gold-text">Android</tspan>
           <tspan dx="16" class="dot">◆</tspan>
         </text>
       </g>
       <!-- Duplicate for smooth continuous scroll -->
       <g transform="translate(1080, 0)">
         <text y="29" class="tech-pill">
-          <tspan x="20" class="cyan-text">⚡ AI &amp; LLMs</tspan>
+          <tspan x="20" class="cyan-text">⚡ LLMs &amp; RAG</tspan>
           <tspan dx="16" class="dot">◆</tspan>
           <tspan dx="16" class="green-text">Python</tspan>
           <tspan dx="16" class="dot">◆</tspan>
           <tspan dx="16" class="gold-text">FastAPI</tspan>
           <tspan dx="16" class="dot">◆</tspan>
-          <tspan dx="16" class="cyan-text">PyTorch</tspan>
+          <tspan dx="16" class="cyan-text">LangGraph</tspan>
           <tspan dx="16" class="dot">◆</tspan>
-          <tspan dx="16" class="green-text">GraphSAGE</tspan>
+          <tspan dx="16" class="green-text">TypeScript</tspan>
           <tspan dx="16" class="dot">◆</tspan>
           <tspan dx="16" class="gold-text">React</tspan>
           <tspan dx="16" class="dot">◆</tspan>
-          <tspan dx="16" class="cyan-text">Next.js</tspan>
+          <tspan dx="16" class="cyan-text">Kotlin</tspan>
           <tspan dx="16" class="dot">◆</tspan>
-          <tspan dx="16" class="green-text">NestJS</tspan>
+          <tspan dx="16" class="green-text">NLP &amp; Embeddings</tspan>
           <tspan dx="16" class="dot">◆</tspan>
           <tspan dx="16" class="gold-text">LangChain</tspan>
           <tspan dx="16" class="dot">◆</tspan>
-          <tspan dx="16" class="cyan-text">PostGIS</tspan>
+          <tspan dx="16" class="cyan-text">SQLite FTS5</tspan>
           <tspan dx="16" class="dot">◆</tspan>
-          <tspan dx="16" class="green-text">GeoSentinel</tspan>
+          <tspan dx="16" class="green-text">MERN Stack</tspan>
           <tspan dx="16" class="dot">◆</tspan>
-          <tspan dx="16" class="gold-text">Docker</tspan>
+          <tspan dx="16" class="gold-text">Android</tspan>
           <tspan dx="16" class="dot">◆</tspan>
         </text>
       </g>

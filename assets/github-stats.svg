@@ -60,22 +60,22 @@
   <!-- Row 1: Public Repositories -->
   <circle cx="34" cy="65" r="4" fill="#36bcf7"/>
   <text x="46" y="69" class="metric-label">Public Repositories</text>
-  <text x="470" y="69" class="metric-value" text-anchor="end">31</text>
+  <text x="470" y="69" class="metric-value" text-anchor="end">19</text>
 
   <!-- Row 2: Total Contributions -->
   <circle cx="34" cy="95" r="4" fill="#ffb347"/>
-  <text x="46" y="99" class="metric-label">Year Contributions</text>
-  <text x="470" y="99" class="metric-value highlight" text-anchor="end">127+</text>
+  <text x="46" y="99" class="metric-label">Core Focus</text>
+  <text x="470" y="99" class="metric-value highlight" text-anchor="end">LLMs, RAG, NLP &amp; Multi-Agent AI</text>
 
   <!-- Row 3: Core Domain -->
   <circle cx="34" cy="125" r="4" fill="#38ef7d"/>
-  <text x="46" y="129" class="metric-label">Core Specialization</text>
-  <text x="470" y="129" class="metric-value" text-anchor="end">AI &amp; Data Science (3rd Yr)</text>
+  <text x="46" y="129" class="metric-label">Academics</text>
+  <text x="470" y="129" class="metric-value" text-anchor="end">B.Tech AI &amp; DS (3rd Yr) @ NSCET</text>
 
   <!-- Row 4: Primary Languages -->
   <circle cx="34" cy="155" r="4" fill="#a371f7"/>
   <text x="46" y="159" class="metric-label">Primary Languages</text>
-  <text x="470" y="159" class="metric-value" text-anchor="end">Python, TypeScript, JavaScript</text>
+  <text x="470" y="159" class="metric-value" text-anchor="end">Python, TypeScript, Kotlin, JS</text>
 
   <!-- Bottom Accent Line -->
   <line x1="25" y1="178" x2="470" y2="178" stroke="url(#goldGrad)" stroke-width="2" opacity="0.6"/>
