@@ -1,0 +1,69 @@
+name: Update Profile Assets
+
+on:
+  schedule:
+    - cron: '15 0 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - '.github/workflows/update-profile.yml'
+      - 'scripts/update-dashboard.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets-update
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Update Hero & Telemetry Dashboard SVGs
+        run: node scripts/update-dashboard.mjs
+        env:
+          GITHUB_USER: pandeeswaran-08
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate CRT Contribution Monitor (Amber)
+        uses: stefashkaa/github-profile-crt@v1
+        with:
+          github-user: pandeeswaran-08
+          themes: amber
+          output-dir: assets
+          commit-and-push: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate Amber Contribution Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: pandeeswaran-08
+          outputs: |
+            assets/snake-dark.svg?palette=github-dark&color_snake=#ffb347&color_dots=#161b22,#3b280e,#7a4f16,#c27d1c,#ffb347
+            assets/snake-light.svg?palette=github-light&color_snake=#b45309&color_dots=#eef2f6,#fde68a,#fbbf24,#d97706,#92400e
+
+      - name: Commit & Push Updated Assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/hero.svg assets/hero-light.svg assets/dashboard.svg assets/dashboard-light.svg assets/amber-dark.svg assets/amber-light.svg assets/snake-dark.svg assets/snake-light.svg
+          if git diff --cached --quiet; then
+            echo "No asset changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: Update live profile assets [skip ci]"
+          git pull --rebase origin main
+          git push origin main
