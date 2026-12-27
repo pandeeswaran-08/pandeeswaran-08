@@ -25,7 +25,7 @@ jobs:
         uses: stefashkaa/github-profile-crt@v1
         with:
           github-user: pandeeswaran-08
-          themes: amber,crt
+          themes: amber
           output-dir: assets
           commit-and-push: true
           commit-message: 'chore: Update CRT contribution monitor [skip ci]'

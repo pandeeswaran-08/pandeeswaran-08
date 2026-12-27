@@ -1,13 +1,6 @@
-<!-- Hero Header -->
+<!-- Bespoke CRT Terminal Hero (Zero external latency) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f2937&height=160&section=header&text=Pandeeswaran%20P&fontSize=44&fontColor=ffb347&animation=fadeIn&fontAlignY=38&desc=AI%20%26amp%3B%20Data%20Science%20%7C%20LLM%2FRAG%20%26amp%3B%20Full-Stack%20Developer&descAlignY=60&descSize=16&descColor=36bcf7" alt="Pandeeswaran P" width="100%" />
-</div>
-
-<!-- Typing Subheader -->
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=FFB347&center=true&vCenter=true&width=600&lines=Building+LLM%2FRAG+%26+Multi-Agent+AI+Systems;B.Tech+AI+%26+Data+Science+%40+NSCET+(3rd+Year);Python+%7C+FastAPI+%7C+LangChain+%7C+MERN+%7C+Kotlin" alt="Typing animation" />
-  </a>
+  <img src="assets/hero.svg" alt="Pandeeswaran Pichaipandi — AI &amp; Data Science Terminal" width="800" />
 </div>
 
 <!-- Compact Social & Metrics Bar -->
@@ -22,16 +15,8 @@
 
 <!-- Animated Tech Marquee -->
 <div align="center">
-  <img src="assets/ticker.svg" alt="Tech Stack Ticker" width="780" />
+  <img src="assets/ticker.svg" alt="Tech Stack Ticker" width="800" />
 </div>
-
----
-
-### 👨‍💻 About
-
-3rd Year **B.Tech AI & Data Science** student at **NSCET, Theni** (Anna University) building **LLM/RAG applications, multi-agent systems, NLP pipelines, and full-stack web & Android apps**.
-
-`Stack:` Python · FastAPI · LangChain · LangGraph · TypeScript · MERN · Kotlin · `Open To:` AI/ML Internships &amp; Collaborations
 
 ---
 
